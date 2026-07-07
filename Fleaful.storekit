@@ -1,0 +1,42 @@
+{
+  "identifier" : "fleaful",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000003",
+      "localizations" : [],
+      "name" : "Fleaful Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "fleaful_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited sale days and full history",
+              "displayName" : "Fleaful Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "fleaful_pro_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Fleaful Pro Monthly",
+          "subscriptionGroupID" : "21000003",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
